@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/TannerMidd/pi-pocket.git",
-  "commit": "d394242da25dc920556d011787f9fcb6ce47a123",
-  "version": "0.31.2",
+  "commit": "0552f132ea192d6c96657e9f432ea98d6c5001c3",
+  "version": "0.33.1",
   "minimumNode": "22.19.0",
-  "releaseTag": "v0.31.2",
-  "releaseUrl": "https://github.com/TannerMidd/pi-pocket/releases/tag/v0.31.2"
+  "releaseTag": "v0.33.1",
+  "releaseUrl": "https://github.com/TannerMidd/pi-pocket/releases/tag/v0.33.1"
 }
